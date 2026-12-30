@@ -9,6 +9,7 @@ An **Orchestrator + Specialized Subagents** system for generating production-rea
 - **Subagent 2 — Customization & Presets Engineer** (`agents/customization-presets-engineer.md`): Implements `My Favorites` saved presets (`localStorage`), Special Notes, caffeine estimates, and hot-drink ice-hiding logic.
 - **Subagent 3 — Checkout & Compliance Engineer** (`agents/checkout-compliance-engineer.md`): Implements scheduled 15-min pickup slots, GST-inclusive pricing, Pay Online + Pay at Counter, and allergen/legal notices.
 - **Subagent 4 — Staff KDS & Security Engineer** (`agents/staff-kds-security-engineer.md`): Implements the `/staff` route, Mobile + 4-digit PIN login, Inventory (86'd items) toggles, and `Delivered at Gate [X]` task buttons.
+- **Subagent 5 — UI & Theme Engineer** (`agents/ui-theme-engineer.md`): Preserves any client-provided color theme, typography, or UI scheme, centralizing tokens in CSS variables.
 
 ## Quick Start
 
